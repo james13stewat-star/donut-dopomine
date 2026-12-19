@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "donutdopamine",
+	"version": "${version}",
+	"name": "Donut Dopamine",
+	"description": "Over-the-top screen effects every time you get paid, get a TP request, get an order delivery or hit an alert on DonutSMP. Client-side only.",
+	"authors": [
+		"you"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/donutdopamine/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.donutdopamine.DonutDopamineClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
